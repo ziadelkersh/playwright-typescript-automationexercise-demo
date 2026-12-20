@@ -14,7 +14,10 @@ export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
-  retries: process.env.CI ? 1 : 0,
+  // Two retries on CI: the suite runs against a live public site, and a slow
+  // search page or an ad interstitial occasionally hides a heading on the first
+  // attempt. A real regression still fails all three attempts.
+  retries: process.env.CI ? 2 : 0,
   // Capped by default: the demo site is shared with other candidates, and high
   // parallelism there produces dropped connections rather than faster runs.
   // Override with WORKERS.
