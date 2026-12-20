@@ -13,7 +13,10 @@ on:
 jobs:
   test:
     name: Tests
-    runs-on: ubuntu-latest
+    # Pinned, not ubuntu-latest: the current ubuntu-latest image is 26.04, which the
+    # Playwright version in package-lock.json (1.56.x) does not support yet. Move it
+    # back to ubuntu-latest once Playwright supports 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     steps:
