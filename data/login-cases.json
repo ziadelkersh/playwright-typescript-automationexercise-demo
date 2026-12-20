@@ -1,0 +1,35 @@
+[
+  {
+    "caseId": "valid-login",
+    "description": "The account created during registration can log in",
+    "emailSource": "registered",
+    "password": "Test@12345",
+    "expectSuccess": true
+  },
+  {
+    "caseId": "invalid-password",
+    "description": "A registered email with the wrong password is rejected",
+    "emailSource": "registered",
+    "password": "Wrong@123",
+    "expectSuccess": false,
+    "expectedError": "Your email or password is incorrect!"
+  },
+  {
+    "caseId": "invalid-email",
+    "description": "A syntactically invalid address is rejected",
+    "emailSource": "literal",
+    "email": "invalid_user@example.com",
+    "password": "Test@12345",
+    "expectSuccess": false,
+    "expectedError": "Your email or password is incorrect!"
+  },
+  {
+    "caseId": "unregistered-user",
+    "description": "A well-formed address that was never registered is rejected",
+    "emailSource": "literal",
+    "email": "unregistered@example.com",
+    "password": "Test@12345",
+    "expectSuccess": false,
+    "expectedError": "Your email or password is incorrect!"
+  }
+]

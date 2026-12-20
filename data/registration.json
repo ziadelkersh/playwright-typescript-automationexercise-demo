@@ -1,0 +1,18 @@
+{
+  "name": "John Automation",
+  "title": "Mr",
+  "password": "Test@12345",
+  "birthDay": "15",
+  "birthMonth": "6",
+  "birthYear": "1995",
+  "firstName": "John",
+  "lastName": "Automation",
+  "company": "Expleo",
+  "address1": "25 Test Street",
+  "address2": "Building 3",
+  "country": "India",
+  "state": "Maharashtra",
+  "city": "Mumbai",
+  "zipcode": "400001",
+  "mobileNumber": "9000000001"
+}

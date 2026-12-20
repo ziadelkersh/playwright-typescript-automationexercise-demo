@@ -1,0 +1,48 @@
+{
+  "searches": [
+    {
+      "keyword": "Blue Top",
+      "description": "Exact product name: a single, unambiguous result",
+      "expectedResultCount": 1,
+      "mustInclude": [{ "id": 1, "name": "Blue Top", "price": "Rs. 500" }]
+    },
+    {
+      "keyword": "Tshirt",
+      "description": "Category keyword: every T-shirt in the Tshirts category",
+      "expectedResultCount": 6,
+      "mustInclude": [{ "id": 2, "name": "Men Tshirt", "price": "Rs. 400" }]
+    },
+    {
+      "keyword": "Dress",
+      "description": "Category keyword: matches the Dress category, so results need not contain the word",
+      "expectedResultCount": 9,
+      "mustInclude": [{ "id": 3, "name": "Sleeveless Dress", "price": "Rs. 1000" }]
+    },
+    {
+      "keyword": "Winter Top",
+      "description": "Second exact name from the brief's product table",
+      "expectedResultCount": 1,
+      "mustInclude": [{ "id": 5, "name": "Winter Top", "price": "Rs. 600" }]
+    }
+  ],
+  "emptySearch": {
+    "keyword": "zzzznotaproduct",
+    "description": "No match: the site answers 200 with an empty product list, not 404"
+  },
+  "cartItems": [
+    {
+      "id": 1,
+      "name": "Blue Top",
+      "price": "Rs. 500",
+      "quantity": 2,
+      "addedFrom": "details"
+    },
+    {
+      "id": 2,
+      "name": "Men Tshirt",
+      "price": "Rs. 400",
+      "quantity": 1,
+      "addedFrom": "listing"
+    }
+  ]
+}
